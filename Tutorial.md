@@ -14,3 +14,8 @@ Then if you reach the coin before the timer expires, another timer will start, n
 
 ![](http://i.imgur.com/MRmkpRV.png)
 
+There are also some Obstacles for now we are only a 1x2 block that you can move by draging left or right if it horizontal 
+and up and down if it is vertical.
+
+![](http://i.imgur.com/obuQdjB.png)
+
