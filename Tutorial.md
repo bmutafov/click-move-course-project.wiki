@@ -1,4 +1,4 @@
 **A basic instruction How to play.**
 
 ![right after the game starts one of the 1x1 Cubes will change its color to light green 
-that is the cube that has to catch the coin.](http://i.imgur.com/4FXz86s.png) 
+that is the cube that has to catch the coin.](http://i.imgur.com/4FXz86s.png).
