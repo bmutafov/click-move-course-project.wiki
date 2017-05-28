@@ -9,3 +9,8 @@ The coin is located at the top of the screen and spawns randomly. When it spawns
 If the timer ends before you reach the coin you will lose the game.
 
 ![123](http://i.imgur.com/7DzhK6h.png)
+
+Then if you reach the coin before the timer expires, another timer will start, now you have some time to bring the coin to the bottom right corner, that is your destination.
+
+![](http://i.imgur.com/MRmkpRV.png)
+
