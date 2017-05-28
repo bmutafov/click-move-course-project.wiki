@@ -18,6 +18,6 @@ There are also some Obstacles for now we are only a 1x2 block that you can move 
 and up and down if it is vertical.
 
 ![](http://i.imgur.com/obuQdjB.png)
-
-More indep Tutorial you can find in the game.
+### 
+More in-depth Tutorial you can find in the game.
 
