@@ -1,3 +1,3 @@
 **Wiki**
 
-*[Home](https://github.com/mutafow/click-move-grid/wiki)
+* [Home](https://github.com/mutafow/click-move-grid/wiki)
