@@ -20,5 +20,5 @@ and up and down if it is vertical.
 ![](http://i.imgur.com/obuQdjB.png)
 
 
-###More in-depth Tutorial you can find in the game.
+### More in-depth Tutorial you can find in the game.
 
