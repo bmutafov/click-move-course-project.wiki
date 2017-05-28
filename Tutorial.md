@@ -4,3 +4,8 @@ Right after the game starts one of the 1x1 Cubes will change its color to light 
 that is the cube that has to catch the coin.
 
 ![](http://i.imgur.com/4FXz86s.png).
+
+The coin is located at the top of the screen and spawns randomly. When it spawns a timer is displayed.
+If the timer ends before you reach the coin you will lose the game.
+
+![123](http://i.imgur.com/7DzhK6h.png)
